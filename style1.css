@@ -1,0 +1,51 @@
+
+
+body {
+    background-color: rgb(203, 213, 221);
+    
+   
+}
+
+
+h1 {
+    text-align: center;
+    color: white;
+    background-color:rgb(44, 44, 91);
+    padding: 25px;
+}
+
+
+
+img {
+   display: block;
+    margin: auto;
+    border-radius: 80px;
+    border: 4px blue;
+    
+} 
+
+#box{
+    border: 2px solid rgb(238, 229, 229);
+    padding: 10px;
+    margin : 5px;
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color:rgb(203, 213, 221);
+}
+
+h2{
+    color: white;
+    background-color:rgb(44, 44, 91) ;
+}
+a:hover {
+    color: red;
+}
+
+form {
+    background-color:rgb(203, 213, 221);
+    padding: 20px;
+}
